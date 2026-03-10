@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Toggle Example</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body id="body">
+
+<h2>Toggle Dark Mode</h2>
+
+<button onclick="toggleMode()">Toggle</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+body{
+background:white;
+color:black;
+text-align:center;
+margin-top:100px;
+font-family:Arial;
+}
+.dark{
+background:black;
+color:white;
+}
+function toggleMode(){
+
+let body = document.getElementById("body");
+
+body.classList.toggle("dark");
+
+}
